@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+  }
+  
+  .container {
+    width: 600px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+  }
+  
+  input {
+    padding: 8px;
+    width: 70%;
+  }
+  
+  button {
+    padding: 8px 12px;
+    cursor: pointer;
+  }
+  
+  #message {
+    color: red;
+    margin-top: 10px;
+  }
+  
+  .game {
+    border-top: 1px solid #ccc;
+    margin-top: 15px;
+    padding-top: 10px;
+  }
+  
+  .game img {
+    width: 120px;
+  }
